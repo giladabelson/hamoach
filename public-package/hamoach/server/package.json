@@ -1,0 +1,28 @@
+{
+  "name": "hamoach",
+  "version": "1.0.0",
+  "description": "Self-hosted MCP server that gives AI agents a shared, persistent memory of projects, tasks and decisions, stored as Markdown.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "tsx server.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx test/run-tools.ts && tsx test/oauth-flow.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "jose": "^6.2.13",
+    "tsx": "^4.23.15",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "@vercel/node": "^5.10.2",
+    "typescript": "^5.9.3"
+  }
+}
